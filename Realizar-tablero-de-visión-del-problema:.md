@@ -1,0 +1,3 @@
+# Realizar tablero de visión del problema:
+
+Es un servicio para los usuarios de la EPS que tienen que reclamar los medicamentos y se tardan horas haciendo largas filas y muchas veces no encuentran el medicamento, se llama claim medication y es una plataforma web que permite buscar y ver en qué momentos están disponibles los medicamentos a diferencia de hacer las largas filas sin éxito, nuestro producto le ahorra tiempo y esfuerzo a los usuarios para reclamar sus medicamentos.
