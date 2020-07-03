@@ -1,3 +1,3 @@
 # Declaración del problema:
 
-La problemática que encontramos fue que, al hacer fila para reclamar medicamentos a la EPS muchas veces perdemos el tiempo haciendo largas filas y cuando llegamos al cubículo nos encontramos con la situación que no se encuentre los medicamentos perdemos tiempo y dinero.
+La problemática que encontramos fue que, al hacer fila para reclamar medicamentos a la EPS muchas veces perdemos el tiempo haciendo largas filas, se encuentra una causa la cual hace referencia al tiempo que pierde las persona haciendo largas filas y al momento de llegar al cubículo no encuentran lo que están buscando, entonces así pierden tiempo y dinero. debido a esto decidimos crear un aplicativo móvil en el cual las personas pueden ahorrar tiempo y dinero, el aplicativo permite que las personas encuentren su medicamento en las farmacias y/o hospitales más cercanos.
