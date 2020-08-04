@@ -1,2 +1,1 @@
-### Historias de usuarios y Criterios de aceptación https://github.com/Juan-hub-a/equipo4_ha_ppi2020/blob/master/img/criterio%201.jpeg
-### Historias de usuarios y Criterios de aceptación https://github.com/Juan-hub-a/equipo4_ha_ppi2020/blob/master/img/criterio2.jpeg
+### Historias de usuarios y Criterios de aceptación https://github.com/Juan-hub-a/equipo4_ha_ppi2020/blob/master/criterios.png
