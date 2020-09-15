@@ -1,1 +1,1 @@
-### Mapa de historia de usuario https://github.com/Juan-hub-a/equipo4_ha_ppi2020/blob/master/img/tabla%20(1).png
+### Mapa de historia de usuario https://github.com/Juan-hub-a/equipo4_ha_ppi2020/blob/master/WhatsApp%20Image%202020-09-14%20at%2010.10.33%20AM.jpeg
