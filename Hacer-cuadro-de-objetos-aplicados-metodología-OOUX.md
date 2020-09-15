@@ -1,1 +1,1 @@
-### Hacer cuadro de objetos aplicados metodología OOUX hhttps://github.com/Juan-hub-a/equipo4_ha_ppi2020/blob/master/WhatsApp%20Image%202020-09-12%20at%202.39.55%20PM.jpeg
+### Hacer cuadro de objetos aplicados metodología OOUX https://github.com/Juan-hub-a/equipo4_ha_ppi2020/blob/master/img/WhatsApp%20Image%202020-09-12%20at%202.39.55%20PM%20(1).jpeg
