@@ -1,0 +1,1 @@
+### Diseño del modelo entidad-relación###  https://github.com/Juan-hub-a/equipo4_ha_ppi2020/blob/master/WhatsApp%20Image%202020-09-14%20at%2011.22.19%20AM%20(1).jpeg
