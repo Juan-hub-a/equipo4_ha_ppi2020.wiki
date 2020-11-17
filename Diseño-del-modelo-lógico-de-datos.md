@@ -1,0 +1,1 @@
+### Diseño del modelo lógico de datos  https://github.com/Juan-hub-a/equipo4_ha_ppi2020/blob/master/img/WhatsApp%20Image%202020-11-12%20at%203.20.38%20PM.jpeg
